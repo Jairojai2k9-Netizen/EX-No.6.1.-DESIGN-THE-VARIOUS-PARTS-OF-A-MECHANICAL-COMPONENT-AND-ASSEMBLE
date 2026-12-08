@@ -1,68 +1,88 @@
-# EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
+EX-No.6.1. DESIGN THE VARIOUS PARTS OF A MECHANICAL COMPONENT AND ASSEMBLE
 
-## DATE:
+AIM
 
-## AIM: 
-To Design the various parts of a mechanical component and assemble it using a bottom-up approach then convert it into the orthographic view
+To model the individual components of a mechanical assembly and combine them using the bottom-up assembly method, followed by generating the corresponding orthographic views using Autodesk Fusion 360.
 
-## REQUIREMENTS: 
-1. Autodesk fusion 360
-2. Windows 10
-3. 4 GB of RAM (integrated graphics recommend 6 GB or more)
-4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
+REQUIREMENTS
 
-## COMMANDS USED:
-### Align: 
-The Align tool allows you to align, distribute or organize selected elements, annotations, tags and text along the axis you specify. Furthermore, the Arrange feature will automatically neatly place your tags around the current view.
-The Align plug-in for Autodesk® Revit® can help to save time while producing complex drawings with large sets of annotation.
-Just select a few elements and the Align tool will sort them for you.
+1. Autodesk Fusion 360 software.
+2. Windows 10 operating system.
+3. 4 GB RAM (integrated graphics with 6 GB or more recommended).
+4. Internet connection with a download speed of at least 2.5 Mbps and an upload speed of 500 Kbps.
 
-### Derive:
-Insert design elements such as Components, Bodies, Sketches, Work geometry, Flat patterns or parameters from another design.
-The inserted elements update with changes to the original design
+COMMANDS USED
 
-### Move: Moves the selected face, body, sketch, or construction geometry a specified distance or angle.
-Select the objects to modify then specify the distance or angle. Use set pivot to reposition the manipulator
+1. Align:
 
-## PROCEDURE:
-### STEP 1: 
- Identifying the given model.
+The Align command is used to position different components accurately by matching their selected reference points or faces. It helps bring individual parts into their required locations and maintain the correct arrangement during assembly.
 
-### STEP 2: Importing the components.
-Firstly, we import all the necessary parts into the assembly project. Here, we use Finger, gear linkage, Secondary Linkage, Base. For, Importing the components into the project, we use the insert derive option in the Insert>Insert Derive.
+2. Derive:
 
-### STEP 3: 
-We place the base model onto the X-Y plane.
+The Derive feature allows design elements such as components, bodies, sketches, construction geometry and parameters to be brought into another design. It also maintains a connection with the original design, allowing changes made to the source elements to be reflected in the derived design.
 
-### STEP 4: Aligning the components
-Then we align the imported, Gear linkage model, in its respective slot of the base.
-For aligning the component onto the base, we use the align option, available in Modify>Align.
-For aligning the component onto the base, we first select the “from” coordinates then we select the “To” coordinates in the given base model. At first, the model might not align properly, so, we use the flip option to bring the component to the desired position.
+3. Move:
 
-### STEP 5: 
-We follow the same steps for aligning the components onto their respective      slots on the base component.
+The Move command is used to change the position or orientation of selected objects, including faces, bodies, sketches and construction geometry. The required movement can be specified using a distance or rotation angle. The Set Pivot option can also be used to change the reference point for movement.
 
-### Note: 
-If the components do not fit properly into the slots, it can be moved into the slot using the Move option.
+PROCEDURE
 
-## INPUT: 
+STEP 1: Identifying the Given Model
 
-#### LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413513-8fa5b9db-0546-49d0-ad4c-230b22984d3c.png)
+Examine the provided mechanical assembly and identify its individual parts. Understand the position and arrangement of each component before starting the assembly process.
 
-#### BASE PLATE  
-![image](https://user-images.githubusercontent.com/113594316/199413545-3b2fd515-6e27-4d28-9da3-c9ce20cb2a42.png)
+STEP 2: Importing the Components
 
-#### GEAR LINKAGE
-![image](https://user-images.githubusercontent.com/113594316/199413566-05708531-fc78-44c9-ab98-4f8a9066d318.png)
+Import all the required parts into the main assembly design. The components used in this model include the Finger, Gear Linkage, Secondary Linkage and Base.
 
-#### FINGER
-![image](https://user-images.githubusercontent.com/113594316/199413594-5de9578e-5800-4e69-8c76-6a5749e31805.png)
+To bring these parts into the assembly, use the Insert Derive command available under the Insert menu. This allows the individual component designs to be included in the main project.
 
-#### ASSEMBLED VIEW
-![image](https://user-images.githubusercontent.com/113594316/199413636-df0a61ce-964f-490d-9a16-e5986ebbf403.png)
+STEP 3: Positioning the Base Component
 
-## OUTPUT:
+Place the Base component on the XY reference plane. This component acts as the foundation for the remaining parts and provides the reference position for assembling the entire mechanism.
 
-## RESULT:
-Thus, a design of various parts of a mechanical component and assemble it using a bottom-up approach in orthographic view has been done
+STEP 4: Aligning the Components
+
+Bring the Gear Linkage component into its corresponding slot on the Base. Select the Align command from the Modify menu to position the part correctly.
+
+First, select the reference point or coordinate on the component that needs to be aligned. Next, choose the corresponding reference point on the Base. If the component appears in the opposite orientation, use the Flip option to adjust its direction and obtain the required position.
+
+STEP 5: Completing the Assembly
+
+Repeat the same alignment procedure for the remaining components. Place each part in its respective position on the Base and ensure that the overall arrangement matches the given assembly drawing.
+
+NOTE:
+
+If any component is not positioned correctly or does not fit into its intended location, use the Move command to make the necessary positional adjustments.
+
+INPUT
+
+LINKAGE
+
+<img width="900" height="614" alt="Screenshot 2026-12-08 190600" src="https://github.com/user-attachments/assets/b3b403f7-5139-4da1-8574-6a74ffade9ca" />
+
+BASE PLATE
+
+<img width="895" height="613" alt="Screenshot 2026-12-08 190622" src="https://github.com/user-attachments/assets/f0eb0aeb-4860-4b6e-9873-1031a901f673" />
+
+GEAR LINKAGE
+
+<img width="893" height="619" alt="Screenshot 2026-12-08 190641" src="https://github.com/user-attachments/assets/90815bba-0bdc-474c-88d0-8927adc85f15" />
+
+FINGER
+
+<img width="901" height="616" alt="Screenshot 2026-12-08 190659" src="https://github.com/user-attachments/assets/7ca128ad-4063-41b4-aacf-1616aa68d2ac" />
+
+
+ASSEMBLED VIEW
+
+<img width="1040" height="731" alt="Screenshot 2026-12-06 183236" src="https://github.com/user-attachments/assets/75b5ac90-8c7f-444c-943b-56b2cd235c5b" />
+
+
+OUTPUT
+
+The completed mechanical assembly containing all the individual components arranged in their respective positions.
+
+RESULT
+
+Thus, the individual parts of the mechanical component were successfully designed and assembled using the bottom-up approach in Autodesk Fusion 360, and the corresponding orthographic representation was prepared.
